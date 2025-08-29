@@ -336,6 +336,3 @@ For enterprise customers requiring dedicated support, please contact our sales t
 - **v1.1.0**: Added multi-schema templates and environment management
 - **v1.2.0**: Enhanced Docker integration and production optimizations
 
----
-
-*SchemaLoom CLI - Enterprise Data Pipeline Management*
